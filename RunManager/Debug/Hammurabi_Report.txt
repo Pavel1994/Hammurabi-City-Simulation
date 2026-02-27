@@ -1,0 +1,7 @@
+==== HAMMURABI FINAL REPORT ====
+Years ruled: 1
+Final population: 0
+Final grain: 680
+Final land: 1100
+Total starved: 99
+Total years: 0
